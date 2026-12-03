@@ -11,6 +11,23 @@
     "icon": "🐧",
     "images": [
       {
+        "value": "ubuntu:27.04",
+        "label": "Ubuntu 27.04",
+        "preInstalled": [
+          "apt",
+          "bash",
+          "coreutils",
+          "curl",
+          "wget",
+          "git",
+          "GCC",
+          "make",
+          "Perl"
+        ],
+        "lastUpdated": "2026-12-02T05:04:06.496731Z",
+        "size": 39825158
+      },
+      {
         "value": "ubuntu:26.10",
         "label": "Ubuntu 26.10",
         "preInstalled": [
@@ -41,8 +58,8 @@
           "make",
           "Perl"
         ],
-        "lastUpdated": "2026-11-16T01:04:20.850043Z",
-        "size": 42166968
+        "lastUpdated": "2026-12-02T05:03:52.725028Z",
+        "size": 42167813
       },
       {
         "value": "ubuntu:25.10",
@@ -94,8 +111,8 @@
           "Python 3.12",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-11-23T22:04:16.863034Z",
-        "size": 29793297
+        "lastUpdated": "2026-12-02T05:03:40.235511Z",
+        "size": 29793821
       },
       {
         "value": "ubuntu:22.04",
@@ -400,7 +417,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-24T23:08:49.225064Z",
+        "lastUpdated": "2026-12-02T11:08:07.798754Z",
         "size": 419179314
       },
       {
@@ -415,7 +432,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-24T23:08:11.009249Z",
+        "lastUpdated": "2026-12-02T14:07:42.588584Z",
         "size": 416242868
       },
       {
@@ -430,7 +447,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-24T23:07:33.093506Z",
+        "lastUpdated": "2026-12-02T17:07:18.36934Z",
         "size": 414031854
       },
       {
@@ -445,7 +462,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-25T02:07:08.265559Z",
+        "lastUpdated": "2026-12-02T17:06:47.852332Z",
         "size": 412095170
       },
       {
@@ -460,7 +477,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-25T02:06:32.119329Z",
+        "lastUpdated": "2026-12-02T20:06:27.540905Z",
         "size": 410426111
       }
     ]
@@ -563,18 +580,6 @@
     "icon": "🦀",
     "images": [
       {
-        "value": "rust:1.100-alpine",
-        "label": "Rust 1.100-alpine",
-        "preInstalled": [
-          "Rust",
-          "Cargo",
-          "rustfmt",
-          "clippy"
-        ],
-        "lastUpdated": "2026-12-01T04:44:36.398235Z",
-        "size": 354154681
-      },
-      {
         "value": "rust:1.100",
         "label": "Rust 1.100",
         "preInstalled": [
@@ -586,8 +591,20 @@
           "Git",
           "make"
         ],
-        "lastUpdated": "2026-11-30T22:45:59.611199Z",
+        "lastUpdated": "2026-12-03T04:44:25.867644Z",
         "size": 604337644
+      },
+      {
+        "value": "rust:1.100-alpine",
+        "label": "Rust 1.100-alpine",
+        "preInstalled": [
+          "Rust",
+          "Cargo",
+          "rustfmt",
+          "clippy"
+        ],
+        "lastUpdated": "2026-12-01T04:44:36.398235Z",
+        "size": 354154681
       },
       {
         "value": "rust:1.99-alpine",
@@ -637,7 +654,41 @@
     "id": "java",
     "label": "Java",
     "icon": "☕",
-    "images": []
+    "images": [
+      {
+        "value": "eclipse-temurin:27",
+        "label": "Java 27",
+        "preInstalled": [
+          "Java JDK",
+          "jlink",
+          "jshell"
+        ],
+        "lastUpdated": "2026-12-02T08:19:42.363794Z",
+        "size": 152026381
+      },
+      {
+        "value": "eclipse-temurin:25",
+        "label": "Java 25",
+        "preInstalled": [
+          "Java JDK",
+          "jlink",
+          "jshell"
+        ],
+        "lastUpdated": "2026-12-02T08:17:49.111714Z",
+        "size": 150988638
+      },
+      {
+        "value": "eclipse-temurin:8",
+        "label": "Java 8",
+        "preInstalled": [
+          "Java JDK",
+          "jlink",
+          "jshell"
+        ],
+        "lastUpdated": "2026-12-02T08:20:44.447566Z",
+        "size": 117521131
+      }
+    ]
   },
   {
     "id": "dotnet",
