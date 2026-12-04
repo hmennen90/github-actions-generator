@@ -24,7 +24,7 @@
           "make",
           "Perl"
         ],
-        "lastUpdated": "2026-12-02T05:04:06.496731Z",
+        "lastUpdated": "2026-12-03T07:04:23.325934Z",
         "size": 39825158
       },
       {
@@ -58,7 +58,7 @@
           "make",
           "Perl"
         ],
-        "lastUpdated": "2026-12-02T05:03:52.725028Z",
+        "lastUpdated": "2026-12-03T07:04:17.52118Z",
         "size": 42167813
       },
       {
@@ -111,7 +111,7 @@
           "Python 3.12",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-12-02T05:03:40.235511Z",
+        "lastUpdated": "2026-12-03T07:04:12.702608Z",
         "size": 29793821
       },
       {
@@ -140,6 +140,18 @@
     "label": "Alpine",
     "icon": "🏔️",
     "images": [
+      {
+        "value": "alpine:3.25",
+        "label": "Alpine 3.25",
+        "preInstalled": [
+          "apk",
+          "busybox",
+          "musl libc",
+          "sh"
+        ],
+        "lastUpdated": "2026-12-04T05:24:27.594845Z",
+        "size": 3870084
+      },
       {
         "value": "alpine:3.24",
         "label": "Alpine 3.24",
@@ -247,18 +259,6 @@
         ],
         "lastUpdated": "2024-01-27T00:47:58.320262Z",
         "size": 2807837
-      },
-      {
-        "value": "alpine:3.15",
-        "label": "Alpine 3.15",
-        "preInstalled": [
-          "apk",
-          "busybox",
-          "musl libc",
-          "sh"
-        ],
-        "lastUpdated": "2023-12-01T02:20:33.160068Z",
-        "size": 2826431
       }
     ]
   },
@@ -665,17 +665,6 @@
         ],
         "lastUpdated": "2026-12-02T08:19:42.363794Z",
         "size": 152026381
-      },
-      {
-        "value": "eclipse-temurin:25",
-        "label": "Java 25",
-        "preInstalled": [
-          "Java JDK",
-          "jlink",
-          "jshell"
-        ],
-        "lastUpdated": "2026-12-02T08:17:49.111714Z",
-        "size": 150988638
       },
       {
         "value": "eclipse-temurin:8",
