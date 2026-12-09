@@ -323,16 +323,28 @@
     "icon": "🟢",
     "images": [
       {
-        "value": "node:26.14-alpine",
-        "label": "Node.js 26.14-alpine",
+        "value": "node:26.15-alpine",
+        "label": "Node.js 26.15-alpine",
         "preInstalled": [
           "Node.js",
           "npm",
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-04T20:39:50.145485Z",
-        "size": 63016158
+        "lastUpdated": "2026-12-09T17:52:38.865816Z",
+        "size": 63064948
+      },
+      {
+        "value": "node:26-alpine",
+        "label": "Node.js 26-alpine",
+        "preInstalled": [
+          "Node.js",
+          "npm",
+          "yarn",
+          "corepack"
+        ],
+        "lastUpdated": "2026-12-09T17:51:51.178093Z",
+        "size": 63064948
       },
       {
         "value": "node:26",
@@ -345,84 +357,20 @@
           "Git",
           "Python 3"
         ],
-        "lastUpdated": "2026-12-04T23:40:16.955875Z",
-        "size": 451644046
+        "lastUpdated": "2026-12-09T17:51:46.779719Z",
+        "size": 451700669
       },
       {
-        "value": "node:26-alpine",
-        "label": "Node.js 26-alpine",
+        "value": "node:22.24-alpine",
+        "label": "Node.js 22.24-alpine",
         "preInstalled": [
           "Node.js",
           "npm",
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-04T20:39:40.460832Z",
-        "size": 63016158
-      },
-      {
-        "value": "node:24.23-alpine",
-        "label": "Node.js 24.23-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-04T20:39:16.169077Z",
-        "size": 62765485
-      },
-      {
-        "value": "node:24",
-        "label": "Node.js 24",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack",
-          "Git",
-          "Python 3"
-        ],
-        "lastUpdated": "2026-12-04T23:39:22.110568Z",
-        "size": 410645576
-      },
-      {
-        "value": "node:24-alpine",
-        "label": "Node.js 24-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-04T20:39:06.87868Z",
-        "size": 62765485
-      },
-      {
-        "value": "node:22.23-alpine",
-        "label": "Node.js 22.23-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-04T20:38:37.596601Z",
-        "size": 61385838
-      },
-      {
-        "value": "node:22",
-        "label": "Node.js 22",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack",
-          "Git",
-          "Python 3"
-        ],
-        "lastUpdated": "2026-12-04T23:38:23.519072Z",
-        "size": 408941464
+        "lastUpdated": "2026-12-09T18:04:45.799222Z",
+        "size": 61538825
       },
       {
         "value": "node:22-alpine",
@@ -433,8 +381,8 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-04T20:38:26.880995Z",
-        "size": 61385838
+        "lastUpdated": "2026-12-09T18:04:34.244795Z",
+        "size": 61538825
       }
     ]
   },
@@ -452,8 +400,8 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-08T08:08:39.772674Z",
-        "size": 19678524
+        "lastUpdated": "2026-12-09T02:10:40.264599Z",
+        "size": 19885785
       },
       {
         "value": "python:3.15",
@@ -467,8 +415,8 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-06T11:07:58.686022Z",
-        "size": 424736055
+        "lastUpdated": "2026-12-09T02:10:37.165005Z",
+        "size": 425043151
       },
       {
         "value": "python:3.14-alpine",
@@ -479,8 +427,8 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-08T08:08:08.664718Z",
-        "size": 17844140
+        "lastUpdated": "2026-12-09T02:08:36.985712Z",
+        "size": 18059557
       },
       {
         "value": "python:3.14",
@@ -494,8 +442,8 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-06T14:07:35.748878Z",
-        "size": 421783142
+        "lastUpdated": "2026-12-09T02:08:21.211142Z",
+        "size": 422103028
       },
       {
         "value": "python:3.13-alpine",
@@ -510,21 +458,6 @@
         "size": 16970268
       },
       {
-        "value": "python:3.13",
-        "label": "Python 3.13",
-        "preInstalled": [
-          "Python",
-          "pip",
-          "setuptools",
-          "wheel",
-          "Git",
-          "GCC",
-          "make"
-        ],
-        "lastUpdated": "2026-12-06T17:07:08.006184Z",
-        "size": 419590447
-      },
-      {
         "value": "python:3.12-alpine",
         "label": "Python 3.12-alpine",
         "preInstalled": [
@@ -537,21 +470,6 @@
         "size": 18081940
       },
       {
-        "value": "python:3.12",
-        "label": "Python 3.12",
-        "preInstalled": [
-          "Python",
-          "pip",
-          "setuptools",
-          "wheel",
-          "Git",
-          "GCC",
-          "make"
-        ],
-        "lastUpdated": "2026-12-06T20:06:56.960028Z",
-        "size": 417635896
-      },
-      {
         "value": "python:3.11-alpine",
         "label": "Python 3.11-alpine",
         "preInstalled": [
@@ -562,21 +480,6 @@
         ],
         "lastUpdated": "2026-12-08T08:06:35.16921Z",
         "size": 20452102
-      },
-      {
-        "value": "python:3.11",
-        "label": "Python 3.11",
-        "preInstalled": [
-          "Python",
-          "pip",
-          "setuptools",
-          "wheel",
-          "Git",
-          "GCC",
-          "make"
-        ],
-        "lastUpdated": "2026-12-06T20:06:25.382803Z",
-        "size": 415981331
       }
     ]
   },
@@ -586,14 +489,14 @@
     "icon": "🐘",
     "images": [
       {
-        "value": "php:8.6-alpine",
-        "label": "PHP 8.6-alpine",
+        "value": "php:8.5-alpine",
+        "label": "PHP 8.5-alpine",
         "preInstalled": [
           "PHP",
           "php-cli"
         ],
-        "lastUpdated": "2026-12-08T16:02:07.530507Z",
-        "size": 49591518
+        "lastUpdated": "2026-12-09T03:59:27.078478Z",
+        "size": 44927858
       },
       {
         "value": "php:8.4-alpine",
@@ -602,7 +505,7 @@
           "PHP",
           "php-cli"
         ],
-        "lastUpdated": "2026-12-08T06:58:16.052021Z",
+        "lastUpdated": "2026-12-09T18:57:12.13888Z",
         "size": 41857342
       }
     ]
@@ -622,8 +525,8 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-01T01:23:00.162775Z",
-        "size": 316629006
+        "lastUpdated": "2026-12-09T01:23:38.565858Z",
+        "size": 323356799
       },
       {
         "value": "golang:1.27-alpine",
@@ -633,8 +536,8 @@
           "Git",
           "ca-certificates"
         ],
-        "lastUpdated": "2026-11-16T07:23:27.867505Z",
-        "size": 75322140
+        "lastUpdated": "2026-12-08T19:24:30.877971Z",
+        "size": 75422408
       },
       {
         "value": "golang:1.26",
@@ -646,8 +549,8 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-01T01:22:33.032607Z",
-        "size": 312825041
+        "lastUpdated": "2026-12-09T01:22:50.475538Z",
+        "size": 319582822
       },
       {
         "value": "golang:1.26-alpine",
@@ -657,8 +560,8 @@
           "Git",
           "ca-certificates"
         ],
-        "lastUpdated": "2026-11-16T07:22:49.595575Z",
-        "size": 71517736
+        "lastUpdated": "2026-12-08T19:23:21.534644Z",
+        "size": 71648347
       }
     ]
   },
@@ -744,26 +647,26 @@
     "icon": "☕",
     "images": [
       {
-        "value": "eclipse-temurin:27",
-        "label": "Java 27",
+        "value": "eclipse-temurin:25",
+        "label": "Java 25",
         "preInstalled": [
           "Java JDK",
           "jlink",
           "jshell"
         ],
-        "lastUpdated": "2026-12-02T08:19:42.363794Z",
-        "size": 152026381
+        "lastUpdated": "2026-12-09T02:16:46.048756Z",
+        "size": 150988638
       },
       {
-        "value": "eclipse-temurin:8",
-        "label": "Java 8",
+        "value": "eclipse-temurin:21",
+        "label": "Java 21",
         "preInstalled": [
           "Java JDK",
           "jlink",
           "jshell"
         ],
-        "lastUpdated": "2026-12-02T08:20:44.447566Z",
-        "size": 117521131
+        "lastUpdated": "2026-12-09T02:15:08.977427Z",
+        "size": 224685353
       }
     ]
   },
