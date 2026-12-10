@@ -331,7 +331,7 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-09T17:52:38.865816Z",
+        "lastUpdated": "2026-12-09T20:05:13.3856Z",
         "size": 63064948
       },
       {
@@ -343,22 +343,32 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-09T17:51:51.178093Z",
+        "lastUpdated": "2026-12-09T20:05:00.894168Z",
         "size": 63064948
       },
       {
-        "value": "node:26",
-        "label": "Node.js 26",
+        "value": "node:24.24-alpine",
+        "label": "Node.js 24.24-alpine",
         "preInstalled": [
           "Node.js",
           "npm",
           "yarn",
-          "corepack",
-          "Git",
-          "Python 3"
+          "corepack"
         ],
-        "lastUpdated": "2026-12-09T17:51:46.779719Z",
-        "size": 451700669
+        "lastUpdated": "2026-12-09T20:04:38.663477Z",
+        "size": 62802486
+      },
+      {
+        "value": "node:24-alpine",
+        "label": "Node.js 24-alpine",
+        "preInstalled": [
+          "Node.js",
+          "npm",
+          "yarn",
+          "corepack"
+        ],
+        "lastUpdated": "2026-12-09T20:04:23.413078Z",
+        "size": 62802486
       },
       {
         "value": "node:22.24-alpine",
@@ -369,7 +379,7 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-09T18:04:45.799222Z",
+        "lastUpdated": "2026-12-09T20:03:48.316789Z",
         "size": 61538825
       },
       {
@@ -381,7 +391,7 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-09T18:04:34.244795Z",
+        "lastUpdated": "2026-12-09T20:03:19.436702Z",
         "size": 61538825
       }
     ]
@@ -489,16 +499,6 @@
     "icon": "🐘",
     "images": [
       {
-        "value": "php:8.5-alpine",
-        "label": "PHP 8.5-alpine",
-        "preInstalled": [
-          "PHP",
-          "php-cli"
-        ],
-        "lastUpdated": "2026-12-09T03:59:27.078478Z",
-        "size": 44927858
-      },
-      {
         "value": "php:8.4-alpine",
         "label": "PHP 8.4-alpine",
         "preInstalled": [
@@ -507,6 +507,26 @@
         ],
         "lastUpdated": "2026-12-09T18:57:12.13888Z",
         "size": 41857342
+      },
+      {
+        "value": "php:8.3-alpine",
+        "label": "PHP 8.3-alpine",
+        "preInstalled": [
+          "PHP",
+          "php-cli"
+        ],
+        "lastUpdated": "2026-12-10T09:56:02.625606Z",
+        "size": 37797004
+      },
+      {
+        "value": "php:8.2-alpine",
+        "label": "PHP 8.2-alpine",
+        "preInstalled": [
+          "PHP",
+          "php-cli"
+        ],
+        "lastUpdated": "2026-12-10T12:54:53.676012Z",
+        "size": 36975958
       }
     ]
   },
@@ -656,17 +676,6 @@
         ],
         "lastUpdated": "2026-12-09T02:16:46.048756Z",
         "size": 150988638
-      },
-      {
-        "value": "eclipse-temurin:21",
-        "label": "Java 21",
-        "preInstalled": [
-          "Java JDK",
-          "jlink",
-          "jshell"
-        ],
-        "lastUpdated": "2026-12-09T02:15:08.977427Z",
-        "size": 224685353
       }
     ]
   },
