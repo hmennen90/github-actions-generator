@@ -410,7 +410,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-09T02:10:40.264599Z",
+        "lastUpdated": "2026-12-11T14:08:14.652238Z",
         "size": 19885785
       },
       {
@@ -425,7 +425,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-09T02:10:37.165005Z",
+        "lastUpdated": "2026-12-11T11:08:00.754194Z",
         "size": 425043151
       },
       {
@@ -437,7 +437,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-09T02:08:36.985712Z",
+        "lastUpdated": "2026-12-11T17:07:40.784529Z",
         "size": 18059557
       },
       {
@@ -452,7 +452,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-09T02:08:21.211142Z",
+        "lastUpdated": "2026-12-11T02:08:06.476829Z",
         "size": 422103028
       },
       {
@@ -464,7 +464,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-08T08:07:37.310189Z",
+        "lastUpdated": "2026-12-11T20:09:04.91142Z",
         "size": 16970268
       },
       {
@@ -476,7 +476,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-08T08:07:06.160606Z",
+        "lastUpdated": "2026-12-11T20:08:33.067429Z",
         "size": 18081940
       },
       {
@@ -488,7 +488,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-08T08:06:35.16921Z",
+        "lastUpdated": "2026-12-11T20:08:00.659186Z",
         "size": 20452102
       }
     ]
@@ -536,6 +536,17 @@
     "icon": "🔵",
     "images": [
       {
+        "value": "golang:1.27-alpine",
+        "label": "Go 1.27-alpine",
+        "preInstalled": [
+          "Go",
+          "Git",
+          "ca-certificates"
+        ],
+        "lastUpdated": "2026-12-11T10:23:28.346376Z",
+        "size": 75422408
+      },
+      {
         "value": "golang:1.27",
         "label": "Go 1.27",
         "preInstalled": [
@@ -545,19 +556,19 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-09T01:23:38.565858Z",
+        "lastUpdated": "2026-12-11T10:23:25.482157Z",
         "size": 323356799
       },
       {
-        "value": "golang:1.27-alpine",
-        "label": "Go 1.27-alpine",
+        "value": "golang:1.26-alpine",
+        "label": "Go 1.26-alpine",
         "preInstalled": [
           "Go",
           "Git",
           "ca-certificates"
         ],
-        "lastUpdated": "2026-12-08T19:24:30.877971Z",
-        "size": 75422408
+        "lastUpdated": "2026-12-11T10:22:49.514052Z",
+        "size": 71648347
       },
       {
         "value": "golang:1.26",
@@ -569,19 +580,8 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-09T01:22:50.475538Z",
+        "lastUpdated": "2026-12-11T10:22:43.616828Z",
         "size": 319582822
-      },
-      {
-        "value": "golang:1.26-alpine",
-        "label": "Go 1.26-alpine",
-        "preInstalled": [
-          "Go",
-          "Git",
-          "ca-certificates"
-        ],
-        "lastUpdated": "2026-12-08T19:23:21.534644Z",
-        "size": 71648347
       }
     ]
   },
@@ -667,15 +667,26 @@
     "icon": "☕",
     "images": [
       {
-        "value": "eclipse-temurin:25",
-        "label": "Java 25",
+        "value": "eclipse-temurin:27",
+        "label": "Java 27",
         "preInstalled": [
           "Java JDK",
           "jlink",
           "jshell"
         ],
-        "lastUpdated": "2026-12-09T02:16:46.048756Z",
-        "size": 150988638
+        "lastUpdated": "2026-12-11T02:23:24.16401Z",
+        "size": 152026381
+      },
+      {
+        "value": "eclipse-temurin:8",
+        "label": "Java 8",
+        "preInstalled": [
+          "Java JDK",
+          "jlink",
+          "jshell"
+        ],
+        "lastUpdated": "2026-12-11T02:25:33.277607Z",
+        "size": 117521131
       }
     ]
   },
