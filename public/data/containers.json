@@ -429,18 +429,6 @@
         "size": 425043151
       },
       {
-        "value": "python:3.14-alpine",
-        "label": "Python 3.14-alpine",
-        "preInstalled": [
-          "Python",
-          "pip",
-          "setuptools",
-          "wheel"
-        ],
-        "lastUpdated": "2026-12-12T05:07:32.900602Z",
-        "size": 18155628
-      },
-      {
         "value": "python:3.14",
         "label": "Python 3.14",
         "preInstalled": [
@@ -452,8 +440,20 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-11T02:08:06.476829Z",
+        "lastUpdated": "2026-12-13T17:07:33.793645Z",
         "size": 422103028
+      },
+      {
+        "value": "python:3.14-alpine",
+        "label": "Python 3.14-alpine",
+        "preInstalled": [
+          "Python",
+          "pip",
+          "setuptools",
+          "wheel"
+        ],
+        "lastUpdated": "2026-12-12T05:07:32.900602Z",
+        "size": 18155628
       },
       {
         "value": "python:3.13-alpine",
@@ -599,7 +599,7 @@
           "rustfmt",
           "clippy"
         ],
-        "lastUpdated": "2026-12-12T04:44:28.882691Z",
+        "lastUpdated": "2026-12-13T13:44:27.967939Z",
         "size": 354169468
       },
       {
