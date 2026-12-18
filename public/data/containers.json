@@ -331,8 +331,22 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-16T08:39:33.660338Z",
-        "size": 63068922
+        "lastUpdated": "2026-12-17T20:39:53.874689Z",
+        "size": 63237186
+      },
+      {
+        "value": "node:26",
+        "label": "Node.js 26",
+        "preInstalled": [
+          "Node.js",
+          "npm",
+          "yarn",
+          "corepack",
+          "Git",
+          "Python 3"
+        ],
+        "lastUpdated": "2026-12-17T23:38:54.424087Z",
+        "size": 451971022
       },
       {
         "value": "node:26-alpine",
@@ -343,8 +357,8 @@
           "yarn",
           "corepack"
         ],
-        "lastUpdated": "2026-12-16T05:39:32.903143Z",
-        "size": 63068922
+        "lastUpdated": "2026-12-17T20:39:06.96389Z",
+        "size": 63237186
       },
       {
         "value": "node:24.24-alpine",
@@ -410,7 +424,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-16T11:08:56.970475Z",
+        "lastUpdated": "2026-12-17T23:08:18.382109Z",
         "size": 19955269
       },
       {
@@ -437,7 +451,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-16T11:08:24.903404Z",
+        "lastUpdated": "2026-12-18T02:07:48.431625Z",
         "size": 18154185
       },
       {
@@ -464,7 +478,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-16T11:07:51.713187Z",
+        "lastUpdated": "2026-12-18T05:07:28.057458Z",
         "size": 16975414
       },
       {
@@ -476,7 +490,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-16T11:07:18.142948Z",
+        "lastUpdated": "2026-12-18T05:06:58.902113Z",
         "size": 18088707
       },
       {
@@ -488,7 +502,7 @@
           "setuptools",
           "wheel"
         ],
-        "lastUpdated": "2026-12-16T11:06:42.709781Z",
+        "lastUpdated": "2026-12-18T05:06:26.851939Z",
         "size": 20458139
       }
     ]
@@ -499,24 +513,24 @@
     "icon": "🐘",
     "images": [
       {
-        "value": "php:8.6-alpine",
-        "label": "PHP 8.6-alpine",
-        "preInstalled": [
-          "PHP",
-          "php-cli"
-        ],
-        "lastUpdated": "2026-12-16T22:01:57.964977Z",
-        "size": 49603126
-      },
-      {
         "value": "php:8.5-alpine",
         "label": "PHP 8.5-alpine",
         "preInstalled": [
           "PHP",
           "php-cli"
         ],
-        "lastUpdated": "2026-12-17T06:59:31.288554Z",
-        "size": 44939429
+        "lastUpdated": "2026-12-17T19:03:41.622119Z",
+        "size": 45039600
+      },
+      {
+        "value": "php:8.2-alpine",
+        "label": "PHP 8.2-alpine",
+        "preInstalled": [
+          "PHP",
+          "php-cli"
+        ],
+        "lastUpdated": "2026-12-17T21:54:57.344646Z",
+        "size": 37014377
       }
     ]
   },
@@ -533,7 +547,7 @@
           "Git",
           "ca-certificates"
         ],
-        "lastUpdated": "2026-12-16T10:23:00.676291Z",
+        "lastUpdated": "2026-12-17T19:23:00.48372Z",
         "size": 75426161
       },
       {
@@ -557,7 +571,7 @@
           "Git",
           "ca-certificates"
         ],
-        "lastUpdated": "2026-12-16T10:22:33.518184Z",
+        "lastUpdated": "2026-12-17T19:22:33.557158Z",
         "size": 71652091
       },
       {
@@ -589,8 +603,8 @@
           "rustfmt",
           "clippy"
         ],
-        "lastUpdated": "2026-12-16T10:44:27.82495Z",
-        "size": 354173071
+        "lastUpdated": "2026-12-18T01:46:03.49338Z",
+        "size": 354186924
       },
       {
         "value": "rust:1.100",
@@ -604,8 +618,8 @@
           "Git",
           "make"
         ],
-        "lastUpdated": "2026-12-07T04:44:26.727299Z",
-        "size": 609891355
+        "lastUpdated": "2026-12-18T01:46:01.32965Z",
+        "size": 609906163
       },
       {
         "value": "rust:1.99-alpine",
