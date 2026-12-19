@@ -281,8 +281,8 @@
           "Git 2.43",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-11-24T05:28:22.124948Z",
-        "size": 49409288
+        "lastUpdated": "2026-12-19T02:27:50.828784Z",
+        "size": 49503992
       },
       {
         "value": "debian:sid",
@@ -295,8 +295,8 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-11-24T05:26:24.404413Z",
-        "size": 50936743
+        "lastUpdated": "2026-12-19T02:26:02.771125Z",
+        "size": 53040212
       },
       {
         "value": "debian:bookworm",
@@ -312,8 +312,8 @@
           "Git 2.39",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-11-24T05:24:23.05386Z",
-        "size": 48526379
+        "lastUpdated": "2026-12-19T02:24:23.451175Z",
+        "size": 48533776
       }
     ]
   },
@@ -322,18 +322,6 @@
     "label": "Node.js",
     "icon": "🟢",
     "images": [
-      {
-        "value": "node:26.15-alpine",
-        "label": "Node.js 26.15-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-17T20:39:53.874689Z",
-        "size": 63237186
-      },
       {
         "value": "node:26",
         "label": "Node.js 26",
@@ -345,68 +333,36 @@
           "Git",
           "Python 3"
         ],
-        "lastUpdated": "2026-12-17T23:38:54.424087Z",
-        "size": 451971022
+        "lastUpdated": "2026-12-19T08:40:45.794686Z",
+        "size": 446837579
       },
       {
-        "value": "node:26-alpine",
-        "label": "Node.js 26-alpine",
+        "value": "node:24",
+        "label": "Node.js 24",
         "preInstalled": [
           "Node.js",
           "npm",
           "yarn",
-          "corepack"
+          "corepack",
+          "Git",
+          "Python 3"
         ],
-        "lastUpdated": "2026-12-17T20:39:06.96389Z",
-        "size": 63237186
+        "lastUpdated": "2026-12-19T08:39:37.002451Z",
+        "size": 410410378
       },
       {
-        "value": "node:24.24-alpine",
-        "label": "Node.js 24.24-alpine",
+        "value": "node:22",
+        "label": "Node.js 22",
         "preInstalled": [
           "Node.js",
           "npm",
           "yarn",
-          "corepack"
+          "corepack",
+          "Git",
+          "Python 3"
         ],
-        "lastUpdated": "2026-12-16T08:39:07.509834Z",
-        "size": 62806275
-      },
-      {
-        "value": "node:24-alpine",
-        "label": "Node.js 24-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-16T08:38:57.65842Z",
-        "size": 62806275
-      },
-      {
-        "value": "node:22.24-alpine",
-        "label": "Node.js 22.24-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-16T08:38:33.788021Z",
-        "size": 61542661
-      },
-      {
-        "value": "node:22-alpine",
-        "label": "Node.js 22-alpine",
-        "preInstalled": [
-          "Node.js",
-          "npm",
-          "yarn",
-          "corepack"
-        ],
-        "lastUpdated": "2026-12-16T08:38:22.712454Z",
-        "size": 61542661
+        "lastUpdated": "2026-12-19T08:38:20.657678Z",
+        "size": 408767360
       }
     ]
   },
@@ -415,18 +371,6 @@
     "label": "Python",
     "icon": "🐍",
     "images": [
-      {
-        "value": "python:3.15-alpine",
-        "label": "Python 3.15-alpine",
-        "preInstalled": [
-          "Python",
-          "pip",
-          "setuptools",
-          "wheel"
-        ],
-        "lastUpdated": "2026-12-17T23:08:18.382109Z",
-        "size": 19955269
-      },
       {
         "value": "python:3.15",
         "label": "Python 3.15",
@@ -439,8 +383,23 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-11T11:08:00.754194Z",
-        "size": 425043151
+        "lastUpdated": "2026-12-19T11:09:51.451682Z",
+        "size": 419903602
+      },
+      {
+        "value": "python:3.14",
+        "label": "Python 3.14",
+        "preInstalled": [
+          "Python",
+          "pip",
+          "setuptools",
+          "wheel",
+          "Git",
+          "GCC",
+          "make"
+        ],
+        "lastUpdated": "2026-12-19T11:09:07.03062Z",
+        "size": 416950410
       },
       {
         "value": "python:3.14-alpine",
@@ -455,8 +414,8 @@
         "size": 18154185
       },
       {
-        "value": "python:3.14",
-        "label": "Python 3.14",
+        "value": "python:3.13",
+        "label": "Python 3.13",
         "preInstalled": [
           "Python",
           "pip",
@@ -466,8 +425,8 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-13T17:07:33.793645Z",
-        "size": 422103028
+        "lastUpdated": "2026-12-19T11:08:21.048673Z",
+        "size": 414459247
       },
       {
         "value": "python:3.13-alpine",
@@ -482,6 +441,21 @@
         "size": 16975414
       },
       {
+        "value": "python:3.12",
+        "label": "Python 3.12",
+        "preInstalled": [
+          "Python",
+          "pip",
+          "setuptools",
+          "wheel",
+          "Git",
+          "GCC",
+          "make"
+        ],
+        "lastUpdated": "2026-12-19T11:07:32.650784Z",
+        "size": 412516969
+      },
+      {
         "value": "python:3.12-alpine",
         "label": "Python 3.12-alpine",
         "preInstalled": [
@@ -492,6 +466,21 @@
         ],
         "lastUpdated": "2026-12-18T05:06:58.902113Z",
         "size": 18088707
+      },
+      {
+        "value": "python:3.11",
+        "label": "Python 3.11",
+        "preInstalled": [
+          "Python",
+          "pip",
+          "setuptools",
+          "wheel",
+          "Git",
+          "GCC",
+          "make"
+        ],
+        "lastUpdated": "2026-12-19T11:06:42.497043Z",
+        "size": 410869184
       },
       {
         "value": "python:3.11-alpine",
@@ -513,24 +502,44 @@
     "icon": "🐘",
     "images": [
       {
+        "value": "php:8.6",
+        "label": "PHP 8.6",
+        "preInstalled": [
+          "PHP",
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
+        ],
+        "lastUpdated": "2026-12-19T10:10:26.168055Z",
+        "size": 188401217
+      },
+      {
         "value": "php:8.5-alpine",
         "label": "PHP 8.5-alpine",
         "preInstalled": [
           "PHP",
           "php-cli"
         ],
-        "lastUpdated": "2026-12-17T19:03:41.622119Z",
+        "lastUpdated": "2026-12-19T10:07:12.990755Z",
         "size": 45039600
       },
       {
-        "value": "php:8.2-alpine",
-        "label": "PHP 8.2-alpine",
+        "value": "php:8.5",
+        "label": "PHP 8.5",
         "preInstalled": [
           "PHP",
-          "php-cli"
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
         ],
-        "lastUpdated": "2026-12-17T21:54:57.344646Z",
-        "size": 37014377
+        "lastUpdated": "2026-12-19T10:07:06.552621Z",
+        "size": 189783042
       }
     ]
   },
@@ -539,6 +548,19 @@
     "label": "Go",
     "icon": "🔵",
     "images": [
+      {
+        "value": "golang:1.27",
+        "label": "Go 1.27",
+        "preInstalled": [
+          "Go",
+          "Git",
+          "GCC",
+          "ca-certificates",
+          "make"
+        ],
+        "lastUpdated": "2026-12-19T10:23:15.624869Z",
+        "size": 317055827
+      },
       {
         "value": "golang:1.27-alpine",
         "label": "Go 1.27-alpine",
@@ -551,8 +573,8 @@
         "size": 75426161
       },
       {
-        "value": "golang:1.27",
-        "label": "Go 1.27",
+        "value": "golang:1.26",
+        "label": "Go 1.26",
         "preInstalled": [
           "Go",
           "Git",
@@ -560,8 +582,8 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-11T10:23:25.482157Z",
-        "size": 323356799
+        "lastUpdated": "2026-12-19T10:22:42.185693Z",
+        "size": 313282081
       },
       {
         "value": "golang:1.26-alpine",
@@ -573,19 +595,6 @@
         ],
         "lastUpdated": "2026-12-17T19:22:33.557158Z",
         "size": 71652091
-      },
-      {
-        "value": "golang:1.26",
-        "label": "Go 1.26",
-        "preInstalled": [
-          "Go",
-          "Git",
-          "GCC",
-          "ca-certificates",
-          "make"
-        ],
-        "lastUpdated": "2026-12-11T10:22:43.616828Z",
-        "size": 319582822
       }
     ]
   },
@@ -594,18 +603,6 @@
     "label": "Rust",
     "icon": "🦀",
     "images": [
-      {
-        "value": "rust:1.100-alpine",
-        "label": "Rust 1.100-alpine",
-        "preInstalled": [
-          "Rust",
-          "Cargo",
-          "rustfmt",
-          "clippy"
-        ],
-        "lastUpdated": "2026-12-18T01:46:03.49338Z",
-        "size": 354186924
-      },
       {
         "value": "rust:1.100",
         "label": "Rust 1.100",
@@ -618,8 +615,20 @@
           "Git",
           "make"
         ],
-        "lastUpdated": "2026-12-18T01:46:01.32965Z",
-        "size": 609906163
+        "lastUpdated": "2026-12-19T07:45:13.459191Z",
+        "size": 604772618
+      },
+      {
+        "value": "rust:1.100-alpine",
+        "label": "Rust 1.100-alpine",
+        "preInstalled": [
+          "Rust",
+          "Cargo",
+          "rustfmt",
+          "clippy"
+        ],
+        "lastUpdated": "2026-12-18T01:46:03.49338Z",
+        "size": 354186924
       },
       {
         "value": "rust:1.99-alpine",
