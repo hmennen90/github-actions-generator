@@ -333,7 +333,7 @@
           "Git",
           "Python 3"
         ],
-        "lastUpdated": "2026-12-19T08:40:45.794686Z",
+        "lastUpdated": "2026-12-19T17:39:34.96954Z",
         "size": 446837579
       },
       {
@@ -347,7 +347,7 @@
           "Git",
           "Python 3"
         ],
-        "lastUpdated": "2026-12-19T08:39:37.002451Z",
+        "lastUpdated": "2026-12-19T17:38:56.118279Z",
         "size": 410410378
       },
       {
@@ -361,7 +361,7 @@
           "Git",
           "Python 3"
         ],
-        "lastUpdated": "2026-12-19T08:38:20.657678Z",
+        "lastUpdated": "2026-12-19T17:38:13.410931Z",
         "size": 408767360
       }
     ]
@@ -383,7 +383,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T11:09:51.451682Z",
+        "lastUpdated": "2026-12-19T20:08:49.217272Z",
         "size": 419903602
       },
       {
@@ -398,7 +398,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T11:09:07.03062Z",
+        "lastUpdated": "2026-12-19T20:08:11.591793Z",
         "size": 416950410
       },
       {
@@ -425,7 +425,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T11:08:21.048673Z",
+        "lastUpdated": "2026-12-19T20:07:33.948359Z",
         "size": 414459247
       },
       {
@@ -452,7 +452,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T11:07:32.650784Z",
+        "lastUpdated": "2026-12-19T23:07:03.075137Z",
         "size": 412516969
       },
       {
@@ -479,7 +479,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T11:06:42.497043Z",
+        "lastUpdated": "2026-12-19T23:06:28.061321Z",
         "size": 410869184
       },
       {
@@ -502,44 +502,34 @@
     "icon": "🐘",
     "images": [
       {
-        "value": "php:8.6",
-        "label": "PHP 8.6",
-        "preInstalled": [
-          "PHP",
-          "php-cli",
-          "php-json",
-          "php-mbstring",
-          "php-xml",
-          "Git",
-          "GCC"
-        ],
-        "lastUpdated": "2026-12-19T10:10:26.168055Z",
-        "size": 188401217
-      },
-      {
-        "value": "php:8.5-alpine",
-        "label": "PHP 8.5-alpine",
+        "value": "php:8.4-alpine",
+        "label": "PHP 8.4-alpine",
         "preInstalled": [
           "PHP",
           "php-cli"
         ],
-        "lastUpdated": "2026-12-19T10:07:12.990755Z",
-        "size": 45039600
+        "lastUpdated": "2026-12-19T18:57:02.272556Z",
+        "size": 41958859
       },
       {
-        "value": "php:8.5",
-        "label": "PHP 8.5",
+        "value": "php:8.3-alpine",
+        "label": "PHP 8.3-alpine",
         "preInstalled": [
           "PHP",
-          "php-cli",
-          "php-json",
-          "php-mbstring",
-          "php-xml",
-          "Git",
-          "GCC"
+          "php-cli"
         ],
-        "lastUpdated": "2026-12-19T10:07:06.552621Z",
-        "size": 189783042
+        "lastUpdated": "2026-12-20T00:55:52.692657Z",
+        "size": 37824889
+      },
+      {
+        "value": "php:8.2-alpine",
+        "label": "PHP 8.2-alpine",
+        "preInstalled": [
+          "PHP",
+          "php-cli"
+        ],
+        "lastUpdated": "2026-12-20T06:54:53.546632Z",
+        "size": 37014377
       }
     ]
   },
@@ -558,7 +548,7 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-19T10:23:15.624869Z",
+        "lastUpdated": "2026-12-19T16:23:10.508134Z",
         "size": 317055827
       },
       {
@@ -582,7 +572,7 @@
           "ca-certificates",
           "make"
         ],
-        "lastUpdated": "2026-12-19T10:22:42.185693Z",
+        "lastUpdated": "2026-12-19T16:22:37.118934Z",
         "size": 313282081
       },
       {
@@ -615,7 +605,7 @@
           "Git",
           "make"
         ],
-        "lastUpdated": "2026-12-19T07:45:13.459191Z",
+        "lastUpdated": "2026-12-19T22:44:30.189379Z",
         "size": 604772618
       },
       {
