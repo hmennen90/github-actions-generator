@@ -111,7 +111,7 @@
           "Python 3.12",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-12-16T07:04:17.325146Z",
+        "lastUpdated": "2026-12-20T19:04:12.783323Z",
         "size": 29795825
       },
       {
@@ -281,7 +281,7 @@
           "Git 2.43",
           "OpenSSL 3.0"
         ],
-        "lastUpdated": "2026-12-19T02:27:50.828784Z",
+        "lastUpdated": "2026-12-20T20:24:53.970505Z",
         "size": 49503992
       },
       {
@@ -295,7 +295,7 @@
           "GCC",
           "make"
         ],
-        "lastUpdated": "2026-12-19T02:26:02.771125Z",
+        "lastUpdated": "2026-12-20T20:24:06.790366Z",
         "size": 53040212
       },
       {
@@ -594,6 +594,18 @@
     "icon": "🦀",
     "images": [
       {
+        "value": "rust:1.100-alpine",
+        "label": "Rust 1.100-alpine",
+        "preInstalled": [
+          "Rust",
+          "Cargo",
+          "rustfmt",
+          "clippy"
+        ],
+        "lastUpdated": "2026-12-20T13:44:35.50067Z",
+        "size": 354186924
+      },
+      {
         "value": "rust:1.100",
         "label": "Rust 1.100",
         "preInstalled": [
@@ -607,18 +619,6 @@
         ],
         "lastUpdated": "2026-12-19T22:44:30.189379Z",
         "size": 604772618
-      },
-      {
-        "value": "rust:1.100-alpine",
-        "label": "Rust 1.100-alpine",
-        "preInstalled": [
-          "Rust",
-          "Cargo",
-          "rustfmt",
-          "clippy"
-        ],
-        "lastUpdated": "2026-12-18T01:46:03.49338Z",
-        "size": 354186924
       },
       {
         "value": "rust:1.99-alpine",
