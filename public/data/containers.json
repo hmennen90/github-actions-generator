@@ -502,34 +502,64 @@
     "icon": "🐘",
     "images": [
       {
-        "value": "php:8.4-alpine",
-        "label": "PHP 8.4-alpine",
+        "value": "php:8.6",
+        "label": "PHP 8.6",
         "preInstalled": [
           "PHP",
-          "php-cli"
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
         ],
-        "lastUpdated": "2026-12-19T18:57:02.272556Z",
-        "size": 41958859
+        "lastUpdated": "2026-12-21T21:59:25.165488Z",
+        "size": 188401217
       },
       {
-        "value": "php:8.3-alpine",
-        "label": "PHP 8.3-alpine",
+        "value": "php:8.4",
+        "label": "PHP 8.4",
         "preInstalled": [
           "PHP",
-          "php-cli"
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
         ],
-        "lastUpdated": "2026-12-20T00:55:52.692657Z",
-        "size": 37824889
+        "lastUpdated": "2026-12-22T03:56:58.059034Z",
+        "size": 185831261
       },
       {
-        "value": "php:8.2-alpine",
-        "label": "PHP 8.2-alpine",
+        "value": "php:8.3",
+        "label": "PHP 8.3",
         "preInstalled": [
           "PHP",
-          "php-cli"
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
         ],
-        "lastUpdated": "2026-12-20T06:54:53.546632Z",
-        "size": 37014377
+        "lastUpdated": "2026-12-22T09:56:00.131158Z",
+        "size": 180903093
+      },
+      {
+        "value": "php:8.2",
+        "label": "PHP 8.2",
+        "preInstalled": [
+          "PHP",
+          "php-cli",
+          "php-json",
+          "php-mbstring",
+          "php-xml",
+          "Git",
+          "GCC"
+        ],
+        "lastUpdated": "2026-12-22T12:54:53.131334Z",
+        "size": 179968023
       }
     ]
   },
